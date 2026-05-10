@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(circle at top, #895129, #000000);
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 60px 20px;
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid blue;
+    box-shadow: 0 0 25px blue;
+    object-fit: cover;
+}
+
+header h1 {
+    font-size: 3.5rem;
+    font-family: 'Great Vibes', cursive;
+    text-shadow: 0 0 15px blue, 0 0 30px blue;
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 25px;
+    text-shadow: 0 0 10px blue;
+}
+
+/* TEXT */
+
+.bio,
+.story-text,
+.song-bio {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.7;
+    color: #ccc;
+    font-size: 0.95rem;
+}
+
+/* RELEASE */
+
+.release img {
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px blue;
+    margin-bottom: 20px;
+}
+
+.release a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: 1px solid blue;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.release a:hover {
+    background: blue;
+    color: black;
+    box-shadow: 0 0 20px blue;
+}
+
+/* GALLERY */
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.gallery img {
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px blue;
+}
+
+/* SOCIALS */
+
+.socials a {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 18px;
+    border: 1px solid blue;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.socials a:hover {
+    background: blue;
+    color: black;
+    box-shadow: 0 0 20px blue;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #050000;
+    margin-top: 30px;
+    color: #aaa;
+}
+/* BOOKING */
+
+.booking-area {
+    margin-top: 25px;
+}
+
+.booking-btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 14px 22px;
+    border: 1px solid blue;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.booking-btn:hover {
+    background: blue;
+    color: black;
+    box-shadow: 0 0 20px blue;
+}
+
+.phone-text {
+    margin-top: 15px;
+    color: #aaa;
+}
+
+.phone-text span {
+    color: white;
+}
+
+.booking-note {
+    margin-top: 20px;
+    color: #777;
+    font-size: 0.9rem;
+}
+/* DISCOGRAPHY */
+
+.discography-item {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 25px;
+    max-width: 1000px;
+    margin: 50px auto;
+    text-align: left;
+}
+
+.discography-item img {
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px blue;
+}
+
+.discography-text {
+    flex: 1;
+}
+
+.discography-text h3 {
+    margin-bottom: 15px;
+    color: white;
+}
+
+.discography-text p {
+    color: #ccc;
+    line-height: 1.7;
+}

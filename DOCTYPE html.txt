@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SheLoveRj</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <img src="https://www.image2url.com/r2/default/files/1777863453979-c2b469bb-6449-49f0-bffc-0e85ec0e6f0f.jpg" alt="Artist Photo">
+
+    <h1>SheLoveRj</h1>
+</header>
+
+<section class="section">
+
+    <h2>Bio</h2>
+
+    <p class="bio">
+        SheLoveRj is a rising rap and hip-hop artist from Jacksonville, Florida, focused on building his sound, brand, and career.
+        Starting with just his phone in 2023, he quickly developed his craft, built a home studio, and began releasing music that shows both energy and emotion.
+        Now restarting his journey in 2026 with a stronger vision, he's focused on growth, consistency, and long-term success in the music industry.
+    </p>
+
+</section>
+
+<section class="section release">
+
+    <h2>Latest Release</h2>
+
+    <img src="https://www.image2url.com/r2/default/files/1777833515338-0ba9e706-40cd-4044-8002-3850783a9969.png" alt="Latest Release Cover">
+
+    <p class="song-bio">
+        "I See What You See" is a playful, story-driven track where SheLoveRj narrates a conversation with his friend about a girl who instantly stands out.
+    </p>
+
+    <a href="https://youtu.be/eBGNPxL0UXA?si=WuLjP2tqwDHR4gxs" target="_blank">
+        Listen on YouTube
+    </a>
+
+</section>
+
+<section class="section">
+
+    <h2>My Story</h2>
+
+    <p class="story-text">
+        My connection to music started at a young age through my father, Vincent Maurice Anderson Jr.
+        Being around studios inspired me to start taking music seriously.
+
+        In 5th grade, I started freestyling with friends and recording on voice memos.
+        In 6th grade, I discovered BandLab and started recording music more seriously.
+
+        Since then, I’ve continued improving year after year and growing into the artist I am today.
+    </p>
+
+</section>
+
+<section class="section">
+
+    <h2>Gallery</h2>
+
+    <div class="gallery">
+
+        <img src="https://www.image2url.com/r2/default/files/1777946100768-b0e12754-6f09-4f58-961f-af435383ee04.jpg">
+
+        <img src="https://www.image2url.com/r2/default/files/1777863606742-67a6adff-72b1-49e1-a790-0f7242f6a903.jpg">
+
+        <img src="https://www.image2url.com/r2/default/files/1777863527768-ed0426bc-fde7-4275-82fe-b8ed18cbc3d2.jpg">
+
+        <img src="https://www.image2url.com/r2/default/files/1777834105189-e558d247-3583-4d17-947c-0bd8ef892e97.jpg">
+
+        <img src="https://www.image2url.com/r2/default/files/1777834138959-5787630f-b737-4bb8-9785-712be0475caf.jpg">
+
+        <img src="https://www.image2url.com/r2/default/files/1777946277844-56a9c4e1-d9ba-4cee-a001-e3cadcd5ff74.jpg">
+
+        <img src="https://www.image2url.com/r2/default/files/1777834228948-242065bf-d155-4bd0-b385-76f5e940c8d0.jpg">
+
+        <img src="https://www.image2url.com/r2/default/files/1777834267558-f12ce58f-826c-441f-828f-b342bdd1919f.jpg">
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <h2>Follow Me</h2>
+
+    <div class="socials">
+
+        <a href="https://www.instagram.com/sheloverj4l/" target="_blank">Instagram</a>
+
+        <a href="https://tiktok.com/@SheLoveRj4L" target="_blank">TikTok</a>
+
+        <a href="https://soundcloud.com/sheloverj4l" target="_blank">SoundCloud</a>
+
+        <a href="https://music.apple.com/us/artist/sheloverj/1754064214" target="_blank">Apple Music</a>
+
+        <a href="https://open.spotify.com/artist/1w7tJW4XTVYEKtFJlzLPRz?si=pu3vQyHdT_y3tcawJQHLdg" target="_blank">Spotify</a>
+
+        <a href="https://www.youtube.com/@SheLoveRj4L" target="_blank">YouTube</a>
+
+        <a href="https://x.com/SheLoveRj4L" target="_blank">Twitter</a>
+
+        <a href="https://genius.com/artists/Sheloverj" target="_blank">Genius</a>
+
+    </div>
+
+</section>
+ <section class="section">
+   <section class="section">
+
+    <h2>Booking & Collabs</h2>
+
+    <p class="bio">
+        For bookings, features, interviews, or collaborations, reach out below.
+        All collabs and features are currently free.
+    </p>
+
+    <div class="booking-area">
+
+        <a href="mailto:SheLoveRj.OfficialArtistPage@gmail.com?subject=Collab%20Offer%20Important"
+           target="_blank"
+           class="booking-btn">
+
+            Email For Collabs / Booking
+
+        </a>
+
+        <p class="phone-text">
+            Phone:
+            <span>(904-780-7635)</span>
+        </p>
+
+    </div>
+
+    <p class="booking-note">
+        ⚡ Collabs & features are free — serious inquiries only.
+        Please include your artist name in your message.
+    </p>
+
+</section>
+
+    <h2>Old Unofficial Discography</h2>
+
+    <!-- Lover Boy Archives -->
+    <div class="discography-item">
+
+        <img src="https://www.image2url.com/r2/default/images/1777941717730-33b3cea7-c486-4d8c-878d-122f5a9eb115.blob">
+
+        <div class="discography-text">
+
+            <h3>12. Lover Boy Archives (Last Lover Boy Scraps) [Mixtape]</h3>
+
+            <p>
+                Released 2 weeks after "Last Lover Boy", Lover Boy Archives is SheLoveRj's second mixtape.
+                It serves as the closing chapter of the Lover Boy era and contains unreleased vault tracks,
+                reflections, and transitional moments in his career.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Last Lover Boy -->
+    <div class="discography-item">
+
+        <img src="https://www.image2url.com/r2/default/images/1777942762503-0a556c93-30f9-4541-a0c8-6dbccc8f6767.blob">
+
+        <div class="discography-text">
+
+            <h3>11. Last Lover Boy (Album)</h3>
+
+            <p>
+                Released February 13th, 2026, Last Lover Boy explores love from beginning to end,
+                covering themes of connection, heartbreak, temptation, and emotional growth.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- DGIHF -->
+    <div class="discography-item">
+
+        <img src="https://www.image2url.com/r2/default/files/1777943273851-5187c954-d16c-4818-83e9-e2ba554ddb57.jpg">
+
+        <div class="discography-text">
+
+            <h3>10. Da Goat In Human Form (Full EP)</h3>
+
+            <p>
+                Released July 25, 2025, this EP highlights SheLoveRj's confidence,
+                lyrical ability, and versatility while teasing future R&B projects.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Tha Maurice II -->
+    <div class="discography-item">
+
+        <img src="https://www.image2url.com/r2/default/files/1777943762156-2fdd4759-f8ae-49e1-b66a-1ad155dd0cc0.jpeg">
+
+        <div class="discography-text">
+
+            <h3>9. Tha Maurice II (Album)</h3>
+
+            <p>
+                Released April 4, 2025, the album blends rap and R&B while showcasing
+                personal storytelling, emotional growth, and artistic development.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Top Priority -->
+    <div class="discography-item">
+
+        <img src="https://www.image2url.com/r2/default/files/1777944058970-a3c45b29-21ab-4b52-a9d5-41eb40c9a426.jpg">
+
+        <div class="discography-text">
+
+            <h3>8. Top Priority (Album)</h3>
+
+            <p>
+                Recorded in a fast-paced environment during 2024,
+                Top Priority captured a determined period of creativity and consistency.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Running From The Dogz -->
+    <div class="discography-item">
+
+        <img src="https://www.image2url.com/r2/default/files/1777944376816-0461abd9-c929-4a78-adbb-b4b4e2d0fe1d.jpg">
+
+        <div class="discography-text">
+
+            <h3>7. Running From The Dogz (Album)</h3>
+
+            <p>
+                Released January 22, 2024, this project delivered a relaxed but confident sound
+                with flashes of artistic growth and experimentation.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Love The Hustle -->
+    <div class="discography-item">
+
+        <img src="https://www.image2url.com/r2/default/files/1777945420868-d97ab99d-30b5-4ba2-982b-0d4b59c01ed3.png">
+
+        <div class="discography-text">
+
+            <h3>6. Love The Hustle (Full EP)</h3>
+
+            <p>
+                Released Christmas 2023, Love The Hustle blended melodic R&B with rap
+                and marked an important early step in SheLoveRj's consistency.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Tha Maurice -->
+    <div class="discography-item">
+
+        <img src="https://www.image2url.com/r2/default/files/1777944812842-7c18ffa3-dd95-444e-ab9a-a20dde5e7c6f.jpg">
+
+        <div class="discography-text">
+
+            <h3>5. Tha Maurice + Deluxe</h3>
+
+            <p>
+                Tha Maurice introduced SheLoveRj's versatility through smooth R&B melodies,
+                laid-back rap, and later expanded into one of his biggest projects with the Deluxe edition.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Left Me With A Few Scars -->
+    <div class="discography-item">
+
+        <img src="https://www.image2url.com/r2/default/files/1777948542479-23d79bff-54a8-46de-be9e-0d5ba7544e6a.png">
+
+        <div class="discography-text">
+
+            <h3>4. Left Me With A Few Scars (Album)</h3>
+
+            <p>
+                This storytelling project focused on heartbreak, reflection,
+                and emotional experiences through personal songwriting.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Ghost Of The Night -->
+    <div class="discography-item">
+
+        <img src="https://www.image2url.com/r2/default/files/1777945619083-e73c6381-4359-4110-aab2-cfdd5e1c6c01.jpg">
+
+        <div class="discography-text">
+
+            <h3>3. Ghost Of The Night (Album)</h3>
+
+            <p>
+                Released August 19, 2023, the project highlighted SheLoveRj's early rap-focused energy
+                and confidence as part of the Break The Internet era.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- King Of Love -->
+    <div class="discography-item">
+
+        <img src="https://www.image2url.com/r2/default/files/1777946645050-644eb284-4024-4323-bae7-e078ff6af9e3.jpg">
+
+        <div class="discography-text">
+
+            <h3>2. The King Of Love (Album)</h3>
+
+            <p>
+                Released in 2022 at age 13, this debut studio album captured
+                the raw beginnings of SheLoveRj's music journey.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- XOXO RJ -->
+    <div class="discography-item">
+
+        <img src="https://www.image2url.com/r2/default/files/1777946960092-48472c76-5e96-4f40-855f-e449a8794c80.jpg">
+
+        <div class="discography-text">
+
+            <h3>1. XOXO RJ (Mixtape)</h3>
+
+            <p>
+                Released in 2022 while still in 6th grade,
+                XOXO RJ represents the beginning of SheLoveRj's creativity and passion for music.
+            </p>
+
+        </div>
+
+    </div>
+
+</section> 
+
+<footer>
+    <p>© 2026 SheLoveRj Website</p>
+</footer>
+
+</body>
+</html>
